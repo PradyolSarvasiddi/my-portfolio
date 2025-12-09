@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pradyol Sarvasiddi | Creative Developer</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    
+    <style>
+        html.lenis { height: auto; }
+        .lenis.lenis-smooth { scroll-behavior: auto; }
+        .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+        .lenis.lenis-stopped { overflow: hidden; }
+    </style>
+</head>
+<body>
+
+    <div class="loader-curtain"></div>
+
+    <div class="optimized-bg"></div>
+    <div class="noise"></div>
+
+    <nav class="navbar">
+        <div class="logo">Pradyol<span class="highlight">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="nav-item">Home</a></li>
+            <li><a href="#about" class="nav-item">About</a></li>
+            <li><a href="#projects" class="nav-item">Work</a></li>
+            <li><a href="#techstack" class="nav-item">Stack</a></li>
+            <li><a href="#certificates" class="nav-item">Certificates</a></li>
+            <li><a href="#contact" class="nav-item btn-contact">Let's Talk</a></li>
+        </ul>
+        <div class="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="hero-label reveal-item">Frontend Developer & AI Enthusiast</p>
+            
+            <h1 class="hero-title" id="heroTitle">
+                <div class="h-line text-white">PRADYOL</div>
+                <div class="h-line"><span class="highlight glow-text">SARVASIDDI</span></div>
+            </h1>
+            
+            <p class="hero-desc reveal-item">
+                Crafting digital experiences with precision and stealth luxury.
+            </p>
+            
+            <div class="hero-buttons reveal-item">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="#contact" class="btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator reveal-item">
+            <span>Scroll to explore</span>
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="about-wrapper">
+            <div class="about-content pop-up">
+                <h2 class="heading-left">About <span class="highlight glow-text">Pradyol</span></h2>
+                <h3 class="subheading">Frontend Developer & Student</h3>
+                <p class="about-text">
+                    I am a 2nd-year computer science student with a passion for building "Stealth Luxury" digital experiences. 
+                    I don't just write code; I engineer systems that are fast, intuitive, and visually stunning.
+                    <br><br>
+                    Currently, I am working on an AI-powered Natural Language Video Editing Agent as my final year project. 
+                    My goal is to earn 10k/month freelancing while building high-value SaaS products.
+                </p>
+                <a href="resume.pdf" download class="btn-primary resume-btn">
+                    Download Resume <i class="fas fa-download"></i>
+                </a>
+            </div>
+            <div class="about-image-container pop-up" style="transition-delay: 0.2s;">
+                <div class="image-frame">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000&auto=format&fit=crop" alt="Pradyol Sarvasiddi" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <h2 class="heading pop-up">Selected <span class="highlight glow-text">Works</span></h2>
+        
+        <div class="wheel-stage pop-up">
+            <div class="wheel" id="projectWheel">
+                <div class="project-card" data-title="Vortex AI" data-desc="Automated agent handling FFmpeg processing via Natural Language commands." data-stack="Python, OpenAI, FFmpeg" data-img="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1000&auto=format&fit=crop" data-git="https://github.com" data-demo="https://github.com">
+                    <div class="card-inner">
+                        <div class="card-icon"><i class="fas fa-robot"></i></div><h3>Vortex AI</h3><p>NLP Video Agent</p><div class="tags"><span>Python</span><span>OpenAI</span></div>
+                    </div>
+                </div>
+                <div class="project-card" data-title="Resume Converter" data-desc="Scrapes portfolios and generates ATS-friendly PDF resumes." data-stack="Node.js, Puppeteer" data-img="https://images.unsplash.com/photo-1586281380349-632531db7ed4?q=80&w=1000&auto=format&fit=crop" data-git="https://github.com" data-demo="https://github.com">
+                    <div class="card-inner">
+                        <div class="card-icon"><i class="fas fa-file-pdf"></i></div><h3>Resume Converter</h3><p>Web-to-PDF</p><div class="tags"><span>Node.js</span><span>Puppeteer</span></div>
+                    </div>
+                </div>
+                <div class="project-card" data-title="Apex Telemetry" data-desc="Live F1 race data visualization dashboard." data-stack="React, WebSockets" data-img="https://images.unsplash.com/photo-1535136928222-3844d0362947?q=80&w=1000&auto=format&fit=crop" data-git="https://github.com" data-demo="https://github.com">
+                    <div class="card-inner">
+                        <div class="card-icon"><i class="fas fa-tachometer-alt"></i></div><h3>Apex Telemetry</h3><p>Live F1 Data</p><div class="tags"><span>React</span><span>WebSockets</span></div>
+                    </div>
+                </div>
+                <div class="project-card" data-title="Sentinel Net" data-desc="Real-time network anomaly detection." data-stack="Python, ML" data-img="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=1000&auto=format&fit=crop" data-git="https://github.com" data-demo="https://github.com">
+                    <div class="card-inner">
+                        <div class="card-icon"><i class="fas fa-shield-alt"></i></div><h3>Sentinel Net</h3><p>ML Security</p><div class="tags"><span>Python</span><span>ML</span></div>
+                    </div>
+                </div>
+                <div class="project-card" data-title="Aura 3D" data-desc="3D Product Configurator for luxury items." data-stack="Three.js, Vue" data-img="https://images.unsplash.com/photo-1617347454431-f49d7ff5c3b1?q=80&w=1000&auto=format&fit=crop" data-git="https://github.com" data-demo="https://github.com">
+                    <div class="card-inner">
+                        <div class="card-icon"><i class="fas fa-shopping-bag"></i></div><h3>Aura 3D</h3><p>WebGL Config</p><div class="tags"><span>Three.js</span><span>Vue</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="drag-instruction pop-up"><i class="fas fa-arrows-alt-h"></i> Drag to Rotate</div>
+    </section>
+
+    <section id="techstack" class="section-padding">
+        <h2 class="heading pop-up">The <span class="highlight glow-text">Arsenal</span></h2>
+        <div class="honeycomb-wrapper stagger-grid">
+            <div class="honeycomb-grid" id="honeycombGrid">
+                <div class="hex-row">
+                    <div class="tech-hex" data-dir="top-left"><i class="devicon-html5-plain"></i><span>HTML5</span></div>
+                    <div class="tech-hex" data-dir="top"><i class="devicon-css3-plain"></i><span>CSS3</span></div>
+                    <div class="tech-hex" data-dir="top-right"><i class="devicon-javascript-plain"></i><span>JavaScript</span></div>
+                </div>
+                <div class="hex-row">
+                    <div class="tech-hex" data-dir="left"><i class="devicon-react-original"></i><span>React</span></div>
+                    <div class="tech-hex center-hex" data-dir="zoom"><i class="devicon-python-plain"></i><span>Python</span></div>
+                    <div class="tech-hex center-hex" data-dir="zoom"><i class="devicon-java-plain"></i><span>Java</span></div>
+                    <div class="tech-hex" data-dir="right"><i class="devicon-nodejs-plain"></i><span>Node.js</span></div>
+                </div>
+                <div class="hex-row">
+                    <div class="tech-hex" data-dir="bottom-left"><i class="devicon-mongodb-plain"></i><span>MongoDB</span></div>
+                    <div class="tech-hex" data-dir="bottom"><i class="devicon-git-plain"></i><span>Git</span></div>
+                    <div class="tech-hex" data-dir="bottom-right"><i class="devicon-tailwindcss-original"></i><span>Tailwind</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="section-padding">
+        <h2 class="heading pop-up">Professional <span class="highlight glow-text">Certifications</span></h2>
+        <div class="cert-grid stagger-grid">
+            <div class="cert-card" data-title="AWS Solutions Architect" data-desc="Expertise in distributed systems." data-img="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1000&auto=format&fit=crop"><div class="cert-icon"><i class="fab fa-aws"></i></div><h3>AWS Solutions Architect</h3><p>Amazon Web Services</p></div>
+            <div class="cert-card" data-title="Google UX Design" data-desc="Foundations of UX design." data-img="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=1000&auto=format&fit=crop"><div class="cert-icon"><i class="fab fa-google"></i></div><h3>Google UX Design</h3><p>Google</p></div>
+            <div class="cert-card" data-title="Meta Front-End" data-desc="React.js mastery." data-img="https://images.unsplash.com/photo-1633356122544-f134324a6cee?q=80&w=1000&auto=format&fit=crop"><div class="cert-icon"><i class="fab fa-react"></i></div><h3>Meta Front-End</h3><p>Meta</p></div>
+            <div class="cert-card" data-title="Python AI" data-desc="ML algorithms." data-img="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=1000&auto=format&fit=crop"><div class="cert-icon"><i class="fab fa-python"></i></div><h3>Advanced Python AI</h3><p>IBM</p></div>
+            <div class="cert-card" data-title="Full Stack" data-desc="MERN Stack." data-img="https://images.unsplash.com/photo-1629904853716-6b03185f1352?q=80&w=1000&auto=format&fit=crop"><div class="cert-icon"><i class="fas fa-server"></i></div><h3>Full Stack Dev</h3><p>Udemy</p></div>
+            <div class="cert-card" data-title="Cybersecurity" data-desc="Network security." data-img="https://images.unsplash.com/photo-1563206767-5b1d972f9fb4?q=80&w=1000&auto=format&fit=crop"><div class="cert-icon"><i class="fas fa-shield-alt"></i></div><h3>Cybersecurity</h3><p>CompTIA</p></div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <h2 class="heading pop-up">Let's <span class="highlight glow-text">Talk</span></h2>
+        <div class="contact-layout">
+            <div class="social-command pop-up">
+                <h3>Connect With Me</h3>
+                <p>Available for freelance projects and collaborations.</p>
+                <div class="social-grid-large stagger-grid">
+                    <a href="https://github.com/pradyol" target="_blank" class="social-card"><i class="fab fa-github"></i><span>Github</span></a>
+                    <a href="https://www.linkedin.com/jobs/" target="_blank" class="social-card"><i class="fab fa-linkedin-in"></i><span>LinkedIn</span></a>
+                    <a href="mailto:pradyolsarvasiddi@gmail.com" class="social-card"><i class="fas fa-envelope"></i><span>Gmail</span></a>
+                    <a href="https://instagram.com/pradyol" target="_blank" class="social-card"><i class="fab fa-instagram"></i><span>Instagram</span></a>
+                </div>
+            </div>
+            
+            <form action="https://api.web3forms.com/submit" method="POST" class="glass-form pop-up" style="transition-delay: 0.2s;">
+                <input type="hidden" name="access_key" value="de9f9d39-9383-4c5c-a26a-6ced009eeca5">
+                
+                <div class="form-group"><label>Your Name</label><input type="text" name="name" placeholder="John Doe" required></div>
+                <div class="form-group"><label>Your Email</label><input type="email" name="email" placeholder="john@example.com" required></div>
+                <div class="form-group"><label>Message</label><textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea></div>
+                <button type="submit" class="btn-primary full-width">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+        <div class="footer-copyright">
+            <p>© 2024 Pradyol Sarvasiddi. Built with Stealth Luxury.</p>
+            <p class="email-footer"><a href="mailto:pradyolsarvasiddi@gmail.com">pradyolsarvasiddi@gmail.com</a></p>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeProject"><i class="fas fa-times"></i></span>
+            <div class="modal-left">
+                <h3 class="proj-title"></h3><div class="modal-divider"></div><p class="proj-desc"></p>
+                <div class="proj-stack-container"><strong>Tech Stack:</strong><div class="proj-stack-tags"></div></div>
+                <div class="proj-buttons"><a href="#" class="btn-primary proj-git" target="_blank">Open Git</a><a href="#" class="btn-secondary proj-demo" target="_blank">View Demo</a></div>
+            </div>
+            <div class="modal-right"><img src="" alt="Project" class="proj-img"></div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="certModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeCert"><i class="fas fa-times"></i></span>
+            <div class="modal-left">
+                <h3 class="modal-title"></h3><div class="modal-divider"></div><p class="modal-desc"></p>
+                <a href="#" class="btn-secondary modal-btn">Verify Credential <i class="fas fa-external-link-alt"></i></a>
+            </div>
+            <div class="modal-right"><img src="" alt="Cert" class="modal-img"></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script> 
+    <script src="script.js"></script>
+</body>
+</html>
